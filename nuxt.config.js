@@ -4,14 +4,14 @@ module.exports = {
   ** Server configuration
   */
   server: {
-    port: 8000,
-    host: '127.0.0.1'
+    port: 5020,
+    host: '0.0.0.0'
   },
   /*
   ** Environment variable configuration
   */
   env: {
-    baseUrl: 'http://127.0.0.1:8000'
+    baseUrl: 'http://127.0.0.1:5020'
   },
   /*
   ** Router configuration
